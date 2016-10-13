@@ -1,5 +1,4 @@
 @Author: Bing Pei
-Welcome to the EasyTriage wiki!
 
 A triage age tool base on Lucene(http://lucene.apache.org/).
 
