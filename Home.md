@@ -1,6 +1,6 @@
 Welcome to the EasyTriage wiki!
 
-A triage tool base on Lucene(http://lucene.apache.org/).
+#A triage age tool base on Lucene(http://lucene.apache.org/).
 
 The main steps are as follows:
 1. Download the log of each test case from url, only download the testcase.log file. 
@@ -9,7 +9,7 @@ The main steps are as follows:
 4. Put each of the triage result to dbc. 
 5. Add the triage result url to json file to upload. 
 
-Class description:
+#Class description:
 1. package com.easytriage.analysis 
   (1)CreateIndexAndSearch: create index according to the logs and search the result based on the key words. 
   (2)Doc: the description of the lucene index file, including the name, content, path. 
