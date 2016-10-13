@@ -1,8 +1,8 @@
 Welcome to the EasyTriage wiki!
 
-#A triage age tool base on Lucene(http://lucene.apache.org/).
+A triage age tool base on Lucene(http://lucene.apache.org/).
 
-The main steps are as follows:
+#The main steps are as follows:
 1. Download the log of each test case from url, only download the testcase.log file. 
 2. Create index for these logs. 
 3. Do search according to the key word and ignore key word in config files. 
