@@ -16,6 +16,7 @@ A triage age tool base on Lucene(http://lucene.apache.org/).
   4. HttpsUtil: support https, for some testcase.log url is with https. 
   5. Triage: the main method for triage, will call the method to do triage for dashboard. 
   6. TriageHelper: support triage action.
+
 #package com.easytriage.result 
   1. LogHandler: help to upload the triage result to dbc. 
   2. SSHHelper: contains ssh method to upload the result url to the json file on mc 
